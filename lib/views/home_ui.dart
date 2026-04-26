@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_thai_hotline_app/views/about_ui.dart';
 import 'package:flutter_thai_hotline_app/views/sub_a_home_ui.dart';
 import 'package:flutter_thai_hotline_app/views/sub_b_home_ui.dart';
 import 'package:flutter_thai_hotline_app/views/sub_c_home_ui.dart';
@@ -35,6 +36,24 @@ class _HomeUiState extends State<HomeUi> {
           ),
         ),
         centerTitle: true,
+        // info icon on the right of appbar
+        actions: [
+          IconButton(
+            onPressed: () {
+              // navigate to about page
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => AboutUi(),
+                ),
+              );
+            },
+            icon: Icon(
+              Icons.info_outline,
+              color: Colors.white,
+            ),
+          ),
+        ],
       ),
       bottomNavigationBar: BottomNavigationBar(
         type: BottomNavigationBarType.fixed,
